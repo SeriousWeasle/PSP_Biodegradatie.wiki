@@ -3,5 +3,6 @@
 
 ![](https://user-images.githubusercontent.com/30732669/165267788-55aaffd0-ced6-40fe-85ae-e50f47e9d978.png)
 
-Als er geen venster verschijnt of deze meteen verdwijnt, zie het onderdeel [Troubleshooting](). Als dit niet werkt, [geef de issue aan](https://github.com/SeriousWeasle/PSP_Biodegradatie/issues) of [neem contact op](mailto:seriousweasle@gmail.com).
+Als er geen venster verschijnt of deze meteen verdwijnt, zie het onderdeel [Troubleshooting](). Als dit niet werkt, geef dan een zo compleet mogelijke omschrijving van het probleem in de [issues](https://github.com/SeriousWeasle/PSP_Biodegradatie/issues) of [neem contact op](mailto:seriousweasle@gmail.com).
+
 2. 
