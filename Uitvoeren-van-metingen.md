@@ -11,7 +11,7 @@ Als er geen venster verschijnt of deze meteen verdwijnt, zie het onderdeel [Trou
 
 /\*TODO - afbeelding invoegen van lopende meting*/
 
-De waarden worden nu opgenomen in millivolt (mV) met het ingestelde interval. [Hier]() is informatie te vinden over het instellen van dit interval. De software zet de bestanden in een .csv-bestand met de opgegeven naam neer in het mapje "output".
+De waarden worden nu opgenomen in millivolt (mV) met het ingestelde interval. [Hier](https://github.com/SeriousWeasle/PSP_Biodegradatie/wiki/Configuratie) is informatie te vinden over het instellen van dit interval. De software zet de bestanden in een .csv-bestand met de opgegeven naam neer in het mapje "output".
 
 # Stoppen van de meting
 Het stoppen van de meting kan gedaan worden door het venster weg te klikken met het kruisje.
