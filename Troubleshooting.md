@@ -3,8 +3,6 @@ In dit gedeelte worden de foutcodes die het programma kan geven aan het begin of
 
 ## Could not write output to csv, make sure other progams are closed
 Dit betekent dat het programma niet naar het .csv-bestand in het output-mapje kan schrijven. Dit kan komen doordat er een ander programma openstaat die dit bestand ook aan het gebruiken is. Dit probleem kan verholpen worden door dit andere programma te sluiten, de software bewaart een interne kopie van de data die niet geschreven kon worden voor situaties zoals deze. Als het programma gesloten is en er een nieuwe meting gedaan wordt verschijnen ook alle meetpunten die in de tussentijd gemeten zijn.
-
-### Oplossingen
 * Sluit de andere programma's.
 
 ## No Serial devices found, retrying...
